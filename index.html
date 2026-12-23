@@ -682,6 +682,10 @@ body.scrolled .topbar:after{content:"";position:absolute;left:0;right:0;bottom:0
 .chat-gate-ico{font-size:calc(var(--fs-base)*(1.2))}
 .chat-gate .btn{margin-left:auto}
 
+.perm-card{border:1px solid rgba(168,85,247,.45);background:linear-gradient(180deg,rgba(168,85,247,.13),rgba(168,85,247,.02))}
+.perm-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.perm-badge{font-weight:800;font-size:calc(var(--fs-base)*(1.07))}
+.perm-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}
 .conv-item{display:flex;align-items:center;gap:11px;padding:11px 0;border-top:1px solid var(--border);border-radius:14px}
 .conv-item:first-child{border-top:none}
 .conv-body{flex:1;min-width:0}
@@ -937,6 +941,50 @@ body.scrolled .topbar:after{content:"";position:absolute;left:0;right:0;bottom:0
 .mgr-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
 .mgr-actions .btn{flex:none}
 .mgr-user{display:flex;align-items:center;gap:9px;padding:8px 0;flex-wrap:wrap}
+.ann-bar{margin:10px 0;padding:10px 12px;border-radius:14px;border:1px solid rgba(255,196,0,.35);
+  background:linear-gradient(135deg,rgba(255,196,0,.14),rgba(255,120,80,.08))}
+.ann-top{display:flex;align-items:center;gap:6px;font-size:calc(var(--fs-base)*(0.86));margin-bottom:4px}
+.ann-close{margin-left:auto;background:none;border:none;color:var(--text2);cursor:pointer;font-size:calc(var(--fs-base)*(0.85))}
+.ann-text{font-size:calc(var(--fs-base)*(0.88));line-height:1.75;white-space:pre-wrap;color:var(--text2)}
+.drawer-sep{margin:14px 0 8px;font-size:calc(var(--fs-base)*(0.82));font-weight:800;color:var(--accent2);letter-spacing:.5px}
+.fursona-card{margin:4px 0 12px;padding:12px;border-radius:16px;border:1px solid rgba(124,92,255,.28);
+  background:linear-gradient(135deg,rgba(124,92,255,.14),rgba(80,180,255,.08))}
+.fs-head{display:flex;align-items:center;gap:6px;font-size:calc(var(--fs-base)*(0.95));margin-bottom:8px}
+.fs-head b{font-weight:800}
+.fs-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.fs-chip{font-size:calc(var(--fs-base)*(0.74));padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--border)}
+.fs-detail{font-size:calc(var(--fs-base)*(0.84));color:var(--text2);line-height:1.75;white-space:pre-wrap}
+.cmt-acts{display:flex;gap:10px;align-items:center;margin-top:3px}
+.cmt-like,.cmt-del{background:none;border:none;cursor:pointer;color:var(--text2);font-size:calc(var(--fs-base)*(0.75));padding:0}
+.cmt-like.on{color:#ff6b8b}
+.cmt-del{opacity:.7}
+.cmt-del:hover{color:#ff8a8a;opacity:1}
+.bubble.recalled{opacity:.62;font-style:italic}
+.bubble-act{background:none;border:none;color:var(--text2);font-size:calc(var(--fs-base)*(0.7));cursor:pointer;padding:2px 2px 0;opacity:.75}
+.bubble-act:hover{color:var(--accent2);opacity:1}
+.bubble-row.mine .bubble-col{align-items:flex-end}
+.group-notice{margin:6px 0 2px;padding:8px 12px;border-radius:12px;background:rgba(124,92,255,.14);border:1px solid rgba(124,92,255,.3);font-size:calc(var(--fs-base)*(0.82));color:var(--text2)}
+.to-top{position:fixed;right:18px;bottom:88px;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);
+  background:rgba(30,26,48,.86);color:#fff;font-size:20px;font-weight:900;cursor:pointer;z-index:60;
+  backdrop-filter:blur(8px);opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{border-color:var(--accent);color:var(--accent2)}
+@media(min-width:861px){.to-top{bottom:28px}}
+.conv-line{display:flex;align-items:center;gap:4px;position:relative}
+.conv-line .conv-row{flex:1;min-width:0}
+.conv-line.pinned{background:linear-gradient(90deg,rgba(124,92,255,.10),transparent);border-radius:12px}
+.conv-more{flex:none;width:30px;height:30px;border-radius:10px;border:1px solid var(--border);background:transparent;color:var(--text2);font-weight:900;cursor:pointer}
+.conv-more:hover{border-color:var(--accent);color:var(--accent)}
+.conv-tag{font-size: calc(var(--fs-base)*(0.66)); padding:1px 6px; border-radius:6px; background:rgba(124,92,255,.18); color:var(--accent2); margin-left:6px; font-weight:800}
+.conv-tag.mute{background:rgba(255,255,255,.08);color:var(--text2)}
+.notif-tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 4px;margin-bottom:6px;scrollbar-width:none}
+.notif-tabs::-webkit-scrollbar{display:none}
+.ntab{flex:none;border:1px solid var(--border);background:transparent;color:var(--text2);border-radius:999px;padding:5px 12px;font-size:calc(var(--fs-base)*(0.8));font-weight:700;cursor:pointer;transition:.2s}
+.ntab i{font-style:normal;margin-left:4px;opacity:.65;font-size:calc(var(--fs-base)*(0.7))}
+.ntab.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.mute-banner{border:1px solid rgba(255,120,120,.5);background:linear-gradient(135deg,rgba(255,90,90,.16),rgba(255,140,90,.1));border-radius:16px;padding:12px 14px;margin:0 0 12px;animation:spring .45s cubic-bezier(.2,1.4,.4,1)}
+.mute-head{font-weight:800;color:#ff9a9a;font-size:calc(var(--fs-base)*(1))}
+.mute-sub{margin-top:4px;font-size:calc(var(--fs-base)*(0.82));color:var(--text2);line-height:1.7}
 .mgr-uname{font-weight:700;font-size:calc(var(--fs-base)*(0.9));display:flex;align-items:center;gap:4px;flex-wrap:wrap}
 .log-row{display:flex;gap:8px;align-items:baseline;padding:7px 0;border-top:1px solid var(--border);
   font-size:calc(var(--fs-base)*(0.8));flex-wrap:wrap}
@@ -1272,6 +1320,41 @@ function openDrawer(html){
 }
 function closeDrawer(){ overlayEl.innerHTML = ""; }
 
+/* 站内输入弹窗：替换浏览器原生 prompt（手机上偶尔会被拦截） */
+function askText(title, desc, placeholder, onOk){
+  openDrawer('<h2 style="font-size:calc(var(--fs-base)*(1.133));margin:0 0 6px">' + escapeHtml(title) + '</h2>'
+    + (desc ? '<p class="tiny muted" style="margin:0 0 10px">' + escapeHtml(desc) + '</p>' : "")
+    + '<textarea class="input" id="ask-text" rows="3" placeholder="' + escapeHtml(placeholder || "") + '" style="width:100%;resize:vertical"></textarea>'
+    + '<div style="display:flex;gap:8px;margin-top:12px">'
+    + '<button class="btn btn-ghost btn-sm" style="flex:1" onclick="closeDrawer()">取消</button>'
+    + '<button class="btn btn-primary btn-sm" style="flex:1" onclick="askTextOk()">确定</button>'
+    + '</div>');
+  window._askTextCb = onOk;
+  setTimeout(function(){ var t = document.getElementById("ask-text"); if(t) t.focus(); }, 60);
+}
+window.askTextOk = function(){
+  var el = document.getElementById("ask-text");
+  var v = el ? String(el.value).trim() : "";
+  closeDrawer();
+  if(v && typeof window._askTextCb === "function") window._askTextCb(v);
+  window._askTextCb = null;
+};
+/* 站内确认弹窗：替换浏览器原生 confirm */
+function askConfirm(title, desc, onOk, okText){
+  openDrawer('<h2 style="font-size:calc(var(--fs-base)*(1.133));margin:0 0 8px">' + escapeHtml(title) + '</h2>'
+    + '<p class="tiny muted" style="margin:0 0 16px">' + escapeHtml(desc || "") + '</p>'
+    + '<div style="display:flex;gap:8px">'
+    + '<button class="btn btn-ghost btn-sm" style="flex:1" onclick="closeDrawer()">取消</button>'
+    + '<button class="btn btn-danger btn-sm" style="flex:1" onclick="askConfirmOk()">' + escapeHtml(okText || "确定") + '</button>'
+    + '</div>');
+  window._askConfirmCb = onOk;
+}
+window.askConfirmOk = function(){
+  closeDrawer();
+  if(typeof window._askConfirmCb === "function") window._askConfirmCb();
+  window._askConfirmCb = null;
+};
+
 /* ============ 设置 ============ */
 function defaultSettings(){
   return {
@@ -1431,13 +1514,66 @@ var MOD_PATTERNS = [
 function aiModerate(text){
   var t = String(text || "");
   for(var i = 0; i < MOD_WORDS.length; i++){
-    if(t.indexOf(MOD_WORDS[i]) >= 0) return { ok:false, reason:"识别到违禁内容「" + MOD_WORDS[i] + "」" };
+    if(t.indexOf(MOD_WORDS[i]) >= 0) return { ok:false, severity:"high", word:MOD_WORDS[i], reason:"识别到违禁内容「" + MOD_WORDS[i] + "」" };
   }
   for(var j = 0; j < MOD_PATTERNS.length; j++){
-    if(MOD_PATTERNS[j].re.test(t)) return { ok:false, reason:MOD_PATTERNS[j].why };
+    if(MOD_PATTERNS[j].re.test(t)) return { ok:false, severity:"medium", reason:MOD_PATTERNS[j].why };
   }
-  if(/[!！?？]{4,}/.test(t) || /(.)\1{8,}/.test(t)) return { ok:false, reason:"刷屏内容已被拦下" };
+  if(/[!！?？]{4,}/.test(t) || /(.)\1{8,}/.test(t)) return { ok:false, severity:"low", reason:"刷屏内容已被拦下" };
   return { ok:true };
+}
+/* ---------- AI 审核处罚：命中违禁词 → 直接禁言 1 天 ---------- */
+var AI_MUTE_DAYS = 1;
+function aiPunish(user, reason, scene){
+  if(!user) return false;
+  if(user.role === "owner") return false;          /* 站长不受任何约束 */
+  if(user.role === "bot") return false;
+  var now = Date.now();
+  if(user.mutedUntil && user.mutedUntil > now) return false;   /* 已在禁言中 */
+  user.mutedUntil = now + AI_MUTE_DAYS * 86400000;
+  user.aiMuteReason = reason || "";
+  user.aiMutedAt = now;
+  user.strikes = (user.strikes || 0) + 1;
+  try{ securityLog("ai-mute", (scene || "content") + " · " + user.id + " · " + (reason || "")); }catch(e){}
+  try{ logAction("mute", "🤖 AI 审核自动禁言 " + user.name + " " + AI_MUTE_DAYS + " 天（" + (reason || "") + "）", "AI 审核"); }catch(e){}
+  /* 通知站长与所有管理员 */
+  var list = state.users.slice();
+  for(var i = 0; i < list.length; i++){
+    var u = list[i];
+    if(!u || u.id === user.id) continue;
+    var isStaff = (u.role === "owner") || !!adminRoleOf(u);
+    if(!isStaff) continue;
+    state.notifications.unshift({
+      id: uid("n_"), userId: u.id,
+      text: "🤖 AI 审核：已自动禁言 " + user.name + " " + AI_MUTE_DAYS + " 天（" + (reason || "违规内容") + "）",
+      link: "#/manage", createdAt: Date.now(), read: false, actorId: user.id, sys: true
+    });
+  }
+  save();
+  return true;
+}
+/* 统一的“审核 + 处罚”入口：返回 {ok, reason, muted} */
+function reviewContent(text, scene){
+  var v = aiModerate(text);
+  if(v.ok) return { ok:true };
+  var cfg = state.settings || {};
+  if(cfg.sensitiveFilter === false && v.severity !== "high") return { ok:true };
+  var me = currentUser();
+  var muted = false;
+  if(v.severity === "high"){ muted = aiPunish(me, v.reason, scene); }
+  return { ok:false, reason:v.reason || "", muted:muted, days:AI_MUTE_DAYS };
+}
+function rejectMsg(r){
+  if(!r) return "发不出去";
+  if(r.muted) return "发不出去：" + r.reason + "｜已自动禁言 " + (r.days || 1) + " 天";
+  return "发不出去：" + (r.reason || "内容不合规");
+}
+function mutedLeftTxt(u){
+  if(!u || !u.mutedUntil || u.mutedUntil <= Date.now()) return "";
+  var ms = u.mutedUntil - Date.now();
+  if(ms >= 86400000) return "禁言中 · 剩 " + Math.ceil(ms / 86400000) + " 天";
+  if(ms >= 3600000) return "禁言中 · 剩 " + Math.ceil(ms / 3600000) + " 小时";
+  return "禁言中 · 剩 " + Math.max(1, Math.ceil(ms / 60000)) + " 分钟";
 }
 function nameTaken(name, exceptId){
   var n = String(name || "").trim().toLowerCase();
@@ -1486,9 +1622,46 @@ function groupNameTaken(name, exceptId){
   }
   return false;
 }
+function isBlockedBetween(a, b){
+  if(!a || !b) return false;
+  if((a.blocked || []).indexOf(b.id) >= 0) return true;
+  if((b.blocked || []).indexOf(a.id) >= 0) return true;
+  return false;
+}
+window.toggleBlock = function(userId){
+  var me = currentUser(); var u = userById(userId);
+  if(!me || !u) return;
+  if(u.id === me.id) return toast("不能拉黑自己");
+  if(u.role === "owner") return toast("站长不能被拉黑");
+  if(!Array.isArray(me.blocked)) me.blocked = [];
+  var i = me.blocked.indexOf(userId);
+  if(i >= 0){
+    me.blocked.splice(i, 1);
+    logAction("unblock", "解除拉黑 " + u.name, me.name);
+    save(); renderApp(); toast("已解除拉黑，" + u.name + " 又能看到你了");
+  }else{
+    askConfirm("拉黑 " + u.name + "？", "拉黑后：互相看不到对方的动态，也不能再私信。随时可以在 TA 的主页解除。", function(){
+      me.blocked.push(userId);
+      logAction("block", "拉黑 " + u.name, me.name);
+      save(); renderApp(); toast("已拉黑 " + u.name);
+    }, "确认拉黑");
+  }
+};
+window.reportUser = function(userId){
+  var me = currentUser(); var u = userById(userId);
+  if(!me || !u) return;
+  askText("举报 " + u.name, "说说 TA 哪里违规了（冒充他人、骚扰、发广告等），站长和管理员会看到。", "写下具体问题…", function(txt){
+    if(!txt || !String(txt).trim()) return false;
+    if(!Array.isArray(state.reports)) state.reports = [];
+    state.reports.unshift({ id:uid("r_"), postId:null, userId:userId, reporterId:me.id, reason:"举报用户 " + u.name + "：" + String(txt).trim(), createdAt:Date.now(), status:"pending" });
+    state.users.forEach(function(x){ if(x.role === "owner" || adminRoleOf(x)) pushNotif(x.id, "🚩 " + me.name + " 举报了 " + u.name, "#/manage", "system", me.id); });
+    save(); renderApp(); toast("举报已提交，等站长/管理员处理");
+  });
+};
 function canChatWith(me, peer){
   if(!me || !peer) return false;
   if(peer.id === me.id) return false;
+  if(isBlockedBetween(me, peer)) return false;
   if(peer.role === "bot") return true;
   var iFollow = (me.following || []).indexOf(peer.id) >= 0;
   var followsMe = (peer.following || []).indexOf(me.id) >= 0;
@@ -1536,6 +1709,81 @@ window.joinGroup = function(gid){
   g.members.push(me.id);
   save(); renderApp();
   toast("已加入「" + g.name + "」");
+};
+window.openGroupSettings = function(gid){
+  var me = currentUser(); if(!me) return;
+  var g = groupById(gid); if(!g) return;
+  var isBoss = g.owner === me.id;
+  var members = (g.members || []).map(userById).filter(Boolean);
+  var html = '<div class="drawer-head"><div class="drawer-title">⚙️ 群设置</div>'
+    + '<button class="icon-btn" onclick="closeDrawer()">✕</button></div><div class="drawer-body">';
+  html += '<div class="set-row"><div><div class="set-label">群名称</div><div class="set-desc">' + escapeHtml(g.name) + '</div></div>'
+    + (isBoss ? '<button class="btn btn-ghost btn-sm" onclick="renameGroup(\'' + gid + '\')">修改</button>' : '') + '</div>';
+  html += '<div class="set-row col"><div class="set-row-head"><div><div class="set-label">群公告</div>'
+    + '<div class="set-desc">' + (g.notice ? escapeHtml(g.notice) : "还没有公告") + '</div></div>'
+    + (isBoss ? '<button class="btn btn-ghost btn-sm" onclick="editGroupNotice(\'' + gid + '\')">编辑</button>' : '')
+    + '</div></div>';
+  html += '<div class="set-row"><div><div class="set-label">' + ((g.members || []).length) + ' 位成员</div><div class="set-desc">群主可以移出成员</div></div>'
+    + (isBoss ? '<button class="btn btn-ghost btn-sm" onclick="toggleGroupPrivacy(\'' + gid + '\')">' + (g.privacy === "public" ? "设为私密" : "设为公开") + '</button>' : '') + '</div>';
+  html += members.map(function(u){
+    var isOwnerOfGroup = u.id === g.owner;
+    return '<div class="mgr-user" style="padding:6px 0">'
+      + '<a href="#/user/' + encodeURIComponent(u.handle || "") + '"><img class="avatar avatar-sm" src="' + avatarFor(u) + '"></a>'
+      + '<div style="flex:1;min-width:0"><div class="mgr-uname">' + escapeHtml(u.name) + (isOwnerOfGroup ? '<span class="role-chip role-owner">群主</span>' : '') + '</div>'
+      + '<div class="tiny muted">@' + escapeHtml(u.handle) + '</div></div>'
+      + (isBoss && !isOwnerOfGroup
+          ? '<button class="btn btn-ghost btn-sm" onclick="transferGroup(\'' + gid + '\',\'' + u.id + '\')">转让</button>'
+            + '<button class="btn btn-ghost btn-sm" onclick="kickMember(\'' + gid + '\',\'' + u.id + '\')">移出</button>'
+          : '')
+      + '</div>';
+  }).join("");
+  if(isBoss){
+    html += '<button class="btn btn-danger btn-block" style="margin-top:12px" onclick="dissolveGroup(\'' + gid + '\')">解散这个群</button>';
+  }
+  html += '</div>';
+  openDrawer(html);
+};
+window.renameGroup = function(gid){
+  var g = groupById(gid); if(!g) return;
+  askText("修改群名称", "起个好记的名字，2–16 个字。", g.name, function(txt){
+    var v = String(txt || "").trim();
+    if(v.length < 2 || v.length > 16) return false;
+    g.name = v; save(); closeDrawer(); renderApp(); toast("群名已更新");
+  });
+};
+window.editGroupNotice = function(gid){
+  var g = groupById(gid); if(!g) return;
+  askText("群公告", "写点什么告诉群里的人，比如活动时间、群规。", g.notice || "", function(txt){
+    g.notice = String(txt || "").trim().slice(0, 120);
+    save(); closeDrawer(); renderApp(); toast(g.notice ? "公告已更新" : "公告已清空");
+  });
+};
+window.kickMember = function(gid, userId){
+  var me = currentUser(); var g = groupById(gid);
+  if(!me || !g || g.owner !== me.id) return toast("只有群主能移出成员");
+  var u = userById(userId); if(!u) return;
+  askConfirm("把 " + u.name + " 移出群？", "TA 之后可以重新加入公开群，私密群需要重新邀请。", function(){
+    g.members = (g.members || []).filter(function(id){ return id !== userId; });
+    save(); closeDrawer(); renderApp(); toast("已移出 " + u.name);
+  }, "移出");
+};
+window.transferGroup = function(gid, userId){
+  var me = currentUser(); var g = groupById(gid);
+  if(!me || !g || g.owner !== me.id) return;
+  var u = userById(userId); if(!u) return;
+  askConfirm("把群主转让给 " + u.name + "？", "转让后你变成普通成员，TA 拥有改名、移人、解散的权限。", function(){
+    g.owner = userId;
+    save(); closeDrawer(); renderApp(); toast("群主已转让给 " + u.name);
+  }, "转让");
+};
+window.dissolveGroup = function(gid){
+  var me = currentUser(); var g = groupById(gid);
+  if(!me || !g || g.owner !== me.id) return;
+  askConfirm("解散「" + g.name + "」？", "群和群里所有聊天记录会一起删除，无法恢复。", function(){
+    state.groups = ensureGroups().filter(function(x){ return x.id !== gid; });
+    state.messages = state.messages.filter(function(m){ return m.groupId !== gid; });
+    save(); closeDrawer(); go("#/chat"); toast("群已解散");
+  }, "解散");
 };
 window.leaveGroup = function(gid){
   var me = currentUser();
@@ -1965,6 +2213,7 @@ function pushNotif(userId, text, link, kind, actorId){
   if(kind === "comment" && !s.notifyComment) return;
   if(kind === "follow" && !s.notifyFollow) return;
   if(kind === "message" && !s.notifyMessage) return;
+  if(kind === "message" && actorId && (target.mutedChats || []).indexOf(actorId) >= 0) return;   /* 免打扰不打扰 */
   state.notifications.unshift({
     id:uid("n_"), userId:userId, text:text, link:link || "#/notifications",
     createdAt:Date.now(), read:false, actorId:actorId || ""
@@ -2028,10 +2277,7 @@ function login(handle, passwordRaw){
   if(!u){ securityState.loginFails++; securityLog("login-failed","unknown-account"); toast("账号或密码错误"); return false; }
   if(u.noLogin || u.role === "bot"){ toast("AI 助手账号不支持登录"); return false; }
   if(u.bannedForever){ toast("该账号已被永久停用"); return false; }
-  if(u.mutedUntil && u.mutedUntil > Date.now()){
-    toast("账号禁言中，剩余 " + Math.ceil((u.mutedUntil - Date.now())/86400000) + " 天");
-    return false;
-  }
+  var mutedOnLogin = (u.mutedUntil && u.mutedUntil > Date.now());
   if(u.password !== hashPassword(passwordRaw)){
     securityState.loginFails++;
     securityLog("login-failed", u.handle);
@@ -2047,9 +2293,12 @@ function login(handle, passwordRaw){
   state.currentUserId = u.id;
   hydrateAvatars(state);
   save();
-  if(u.role === "owner") location.hash = "#/admin";
+  if(u.role === "owner" && location.hash !== "#/admin") location.hash = "#/admin";
+  ensureWeekly();
   renderApp();
-  toast("欢迎回来，" + u.name);
+  setTimeout(renderApp, 30);   /* 双保险：hash 相同时也刷新一次，权限立即生效 */
+  if(mutedOnLogin){ toast("你正在禁言中，" + mutedLeftTxt(u) + "，可以浏览但不能发言"); }
+  else { toast("欢迎回来，" + u.name); }
   return true;
 }
 function register(name, handle, passwordRaw, emoji, color){
@@ -2083,7 +2332,7 @@ function toggleLike(postId){
   if(idx >= 0){ p.likes.splice(idx,1); }
   else {
     p.likes.push(me.id);
-    pushNotif(p.authorId, me.name + " 赞了你的动态", "#/notifications", "like", me.id);
+    pushNotif(p.authorId, me.name + " 赞了你的动态", "#/post/" + p.id, "like", me.id);
     awardQuiet(me.id, "like");
     awardQuiet(p.authorId, "liked");
   }
@@ -2095,14 +2344,19 @@ function addComment(postId, text){
   for(var i=0;i<state.posts.length;i++){ if(state.posts[i].id === postId){ p = state.posts[i]; break; } }
   var me = currentUser();
   if(!p || !me || !String(text || "").trim()) return;
+  if(me.mutedUntil && me.mutedUntil > Date.now()){ toast("你正在禁言中，" + mutedLeftTxt(me) + "，暂时不能评论"); return; }
+  var rvC = reviewContent(String(text).trim(), "comment");
+  if(!rvC.ok){ toast(rejectMsg(rvC)); if(rvC.muted) renderApp(); return; }
   p.comments.push({ id:uid("c_"), authorId:me.id, content:String(text).trim(), createdAt:Date.now() });
-  pushNotif(p.authorId, me.name + " 评论了你：" + String(text).trim().slice(0,24), "#/notifications", "comment", me.id);
+  pushNotif(p.authorId, me.name + " 评论了你：" + String(text).trim().slice(0,24), "#/post/" + p.id, "comment", me.id);
   awardQuiet(me.id, "comment");
   save(); renderApp();
 }
-/* 本地演示：审核规则留空，需要时自行补充 */
-function moderationCheck(text){
-  return { blocked:false };
+/* 内容审核：复用站内违禁词 / 联系方式 / 外链 / 刷屏规则
+   「敏感内容过滤」开关关闭时：违法类违禁词照样拦，只放宽联系方式与外链 */
+function moderationCheck(text, scene){
+  var r = reviewContent(text, scene || "post");
+  return { blocked: !r.ok, reason: r.reason, muted: !!r.muted, days: r.days };
 }
 function isOwner(){
   var u = currentUser();
@@ -2111,6 +2365,7 @@ function isOwner(){
 function canSeePost(p){
   var a = userById(p.authorId), m = currentUser();
   if(!a || p.hidden) return false;
+  if(m && isBlockedBetween(m, a)) return false;   /* 拉黑后互相看不到动态 */
   if(m && m.id === a.id) return true;              /* 自己的动态一定可见 */
   if(a.privateEverything) return false;             /* 完全隐藏主页 */
   if(a.privatePosts && (!m || m.following.indexOf(a.id) < 0)) return false; /* 私密动态：仅关注者可见 */
@@ -2219,7 +2474,7 @@ window.toggleFollow = function(userId){
   else {
     me.following.push(userId);
     toast("关注成功");
-    pushNotif(userId, me.name + " 关注了你", "#/notifications", "follow");
+    pushNotif(userId, me.name + " 关注了你", "#/user/" + encodeURIComponent(me.handle), "follow", me.id);
   }
   save(); renderApp();
 };
@@ -2230,16 +2485,16 @@ window.runSearch = function(inputId){
   go("#/search?q=" + encodeURIComponent(q));
 };
 window.reportPost = function(id){
-  var reason = prompt("举报原因（色情、暴力、骚扰、其他）");
-  if(!reason) return;
   var me = currentUser();
-  if(!me) return;
-  state.reports.push({
-    id:uid("r_"), postId:id, reporterId:me.id,
-    reason:String(reason).slice(0,120), createdAt:Date.now(), status:"pending"
+  if(!me){ toast("请先登录"); return; }
+  askText("举报这条动态", "写一下原因（色情 / 暴力 / 骚扰 / 盗图 等），站长会尽快处理", "例如：盗用别人的兽装照片", function(reason){
+    state.reports.push({
+      id:uid("r_"), postId:id, reporterId:me.id,
+      reason:String(reason).slice(0,120), createdAt:Date.now(), status:"pending"
+    });
+    save();
+    toast("举报已提交，等待审核");
   });
-  save();
-  toast("举报已提交，等待审核");
 };
 window.togglePrivacy = function(k){
   var m = currentUser();
@@ -2370,12 +2625,29 @@ window.moderateReport = function(id, decision){
   for(var i=0;i<state.reports.length;i++){ if(state.reports[i].id === id){ r = state.reports[i]; break; } }
   if(!r) return;
   if(decision === "remove"){
+    if(r.userId && !r.postId){
+      var tu = userById(r.userId);
+      if(tu && tu.role !== "owner" && tu.role !== "bot"){
+        tu.strikes = (tu.strikes || 0) + 1;
+        var dd = [1,1,7,30,365,3650][Math.min(tu.strikes - 1, 5)];
+        tu.mutedUntil = Date.now() + dd * 86400000;
+        state.notifications.unshift({
+          id:uid("n_"), userId:tu.id,
+          text:"你的账号因被举报违规，被禁言 " + (dd >= 365 ? (dd/365) + " 年" : dd + " 天") + "，可提交申诉。",
+          createdAt:Date.now(), read:false
+        });
+      }
+      r.status = "removed";
+      logAction("report", "处理用户举报");
+      save(); renderApp(); toast("已处理这条用户举报");
+      return;
+    }
     var p = null;
     for(var j=0;j<state.posts.length;j++){ if(state.posts[j].id === r.postId){ p = state.posts[j]; break; } }
     if(p){
       p.hidden = true;
       var u = userById(p.authorId);
-      if(u && u.role === "user"){
+      if(u && u.role !== "owner" && u.role !== "bot"){
         u.strikes = (u.strikes || 0) + 1;
         var days = [1,1,7,30,365,3650];
         var d = days[Math.min(u.strikes - 1, 5)];
@@ -2398,14 +2670,14 @@ window.moderateReport = function(id, decision){
 window.submitAppeal = function(){
   var m = currentUser();
   if(!m) return;
-  var reason = prompt("请填写申诉理由");
-  if(!reason) return;
-  state.reports.push({
-    id:uid("a_"), appeal:true, reporterId:m.id,
-    reason:String(reason).slice(0,300), createdAt:Date.now(), status:"appeal"
+  askText("提交申诉", "说明一下情况，站长会重新审核", "例如：我的动态被误判了，内容是自己的兽装照片", function(reason){
+    state.reports.push({
+      id:uid("a_"), appeal:true, reporterId:m.id,
+      reason:String(reason).slice(0,300), createdAt:Date.now(), status:"appeal"
+    });
+    save();
+    toast("申诉已提交，等待站长处理");
   });
-  save();
-  toast("申诉已提交，等待站长处理");
 };
 
 window.markNotifRead = function(id){
@@ -2414,6 +2686,26 @@ window.markNotifRead = function(id){
   if(!n || n.read) return;
   n.read = true;
   save();
+  setTimeout(function(){ if(location.hash.indexOf("#/notifications") === 0) renderApp(); }, 60);
+};
+window._notifTab = "all";
+function notifKind(n){
+  if(!n) return "system";
+  var t = n.text || "";
+  if(t.indexOf("赞了你的动态") >= 0) return "like";
+  if(t.indexOf("评论了你") >= 0) return "comment";
+  if(t.indexOf("关注了你") >= 0) return "follow";
+  if(t.indexOf("AI 审核") >= 0 || t.indexOf("禁言") >= 0) return "system";
+  return n.sys ? "system" : "other";
+}
+window.setNotifTab = function(t){ window._notifTab = t; renderApp(); };
+window.clearReadNotif = function(){
+  var me = currentUser(); if(!me) return;
+  var before = state.notifications.length;
+  state.notifications = state.notifications.filter(function(n){ return !(n.userId === me.id && n.read); });
+  var removed = before - state.notifications.length;
+  save(); renderApp();
+  toast(removed ? ("已清空 " + removed + " 条已读通知") : "没有已读通知可以清");
 };
 window.markAllRead = function(){
   var n = 0;
@@ -2555,7 +2847,7 @@ function renderDraftMedia(){
   box.className = "media-grid" + (media.length === 1 ? " single" : "");
   box.innerHTML = media.map(function(m, i){
     var inner = m.type === "video"
-      ? '<video src="' + m.src + '" controls preload="metadata"></video>'
+      ? '<video src="' + m.src + '" controls' + (state.settings && state.settings.autoPlayVideo ? ' muted autoplay loop playsinline' : '') + ' preload="metadata"></video>'
       : '<img src="' + m.src + '" alt="预览">';
     return '<div class="media-cell">' + inner
       + '<button class="media-remove" title="移除" onclick="removeDraftMedia(' + i + ')">✕</button></div>';
@@ -2744,11 +3036,14 @@ function renderChatBody(){
     gmsgs.forEach(function(m){
       var mine = m.from === me.id;
       var u = userById(m.from) || { name:"已注销", emoji:"🐾", color:"#888" };
-      html += '<div class="bubble-row' + (mine ? " mine" : "") + '">'
-        + (mine ? "" : '<img class="avatar avatar-sm" src="' + avatarFor(u) + '">')
+      var canRecall = mine && !m.recalled && (Date.now() - m.createdAt < 120000);
+      html += '<div class="bubble-row' + (mine ? " mine" : "") + '" data-mid="' + m.id + '">'
+        + (mine ? "" : '<a href="#/user/' + encodeURIComponent(u.handle||"") + '"><img class="avatar avatar-sm" src="' + avatarFor(u) + '"></a>')
         + '<div class="bubble-col">'
         +   (mine ? "" : '<div class="bubble-name">' + escapeHtml(u.name) + '</div>')
-        +   '<div class="bubble' + (mine ? " mine" : "") + '">' + formatContent(m.content) + '</div>'
+        +   '<div class="bubble' + (mine ? " mine" : "") + (m.recalled ? " recalled" : "") + '">'
+        +     (m.recalled ? "（" + (mine ? "你" : escapeHtml(u.name)) + "撤回了一条消息）" : formatContent(m.content)) + '</div>'
+        +   (canRecall ? '<button class="bubble-act" onclick="recallMsg(\'' + m.id + '\')">撤回</button>' : '')
         + '</div></div>';
     });
     el.innerHTML = html || '<p class="muted tiny" style="text-align:center;padding:22px 0">群里还没人说话，来打个招呼吧～</p>';
@@ -2757,10 +3052,13 @@ function renderChatBody(){
     var msgs = conversationMessages(me.id, peer.id);
     msgs.forEach(function(m){
       var mine = m.from === me.id;
-      html += '<div class="bubble-row' + (mine ? " mine" : "") + '">'
+      var canRecall = mine && !m.recalled && (Date.now() - m.createdAt < 120000);
+      html += '<div class="bubble-row' + (mine ? " mine" : "") + '" data-mid="' + m.id + '">'
         + '<img class="avatar avatar-sm" src="' + avatarFor(mine ? me : peer) + '">'
-        + '<div class="bubble-col"><div class="bubble' + (mine ? " mine" : "") + '">' + formatContent(m.content) + '</div></div>'
-        + '</div>';
+        + '<div class="bubble-col"><div class="bubble' + (mine ? " mine" : "") + (m.recalled ? " recalled" : "") + '">'
+        +   (m.recalled ? "（你撤回了一条消息）" : formatContent(m.content)) + '</div>'
+        +   (canRecall ? '<button class="bubble-act" onclick="recallMsg(\'' + m.id + '\')">撤回</button>' : '')
+        + '</div></div>';
     });
     el.innerHTML = html || '<p class="muted tiny" style="text-align:center;padding:22px 0">还没有聊天记录，先说句话吧～</p>';
   }
@@ -2773,10 +3071,22 @@ function renderChatBody(){
   });
   if(changed) save();
 }
+window.recallMsg = function(id){
+  var me = currentUser(); if(!me) return;
+  var m = null;
+  for(var i = 0; i < state.messages.length; i++){ if(state.messages[i].id === id){ m = state.messages[i]; break; } }
+  if(!m) return;
+  if(m.from !== me.id) return toast("只能撤回自己的消息");
+  if(Date.now() - m.createdAt >= 120000) return toast("超过 2 分钟了，撤回不了");
+  m.recalled = true;
+  m.content = "";
+  save(); renderChatBody();
+  toast("已撤回");
+};
 window.sendChat = function(preset){
   var me = currentUser();
   if(!me) return;
-  if(me.mutedUntil && me.mutedUntil > Date.now()){ toast("你正在禁言中，暂时不能发言"); return; }
+  if(me.mutedUntil && me.mutedUntil > Date.now()){ toast("你正在禁言中，" + mutedLeftTxt(me) + "，暂时不能发言"); return; }
   if(!rateAllowed("chat:" + me.id, 30, 60000)) return;
   var t = chatTarget();
   if(t.type === "list" || t.type === "missing") return;
@@ -2787,8 +3097,8 @@ window.sendChat = function(preset){
   if(!text) return;
   if(text.length > 300){ toast("一条消息最多 300 字"); return; }
 
-  var verdict = aiModerate(text);
-  if(!verdict.ok){ toast("发不出去：" + verdict.reason); return; }
+  var verdict = reviewContent(text, "message");
+  if(!verdict.ok){ toast(rejectMsg(verdict)); if(verdict.muted) renderApp(); return; }
 
   var panel = document.getElementById("emoji-panel");
   if(panel) panel.classList.remove("open");
@@ -2902,7 +3212,7 @@ function renderPostCard(p){
     +     '<div class="dcard-name">' + escapeHtml(a.name) + levelBadge(a)
     +       (a.role === "bot" ? '<span class="tag-chip" style="padding:1px 8px;font-size:calc(var(--fs-base)*(0.733))">AI</span>' : "")
     +     '</div>'
-    +     '<div class="tiny muted">@' + escapeHtml(a.handle) + ' · ' + timeAgo(p.createdAt) + '</div>'
+    +     '<div class="tiny muted">@' + escapeHtml(a.handle) + ' · ' + timeAgo(p.createdAt) + (p.editedAt ? ' · 已编辑' : '') + '</div>'
     +   '</div>'
     +   (me && me.id !== a.id
           ? '<button class="btn btn-xs ' + (iFollow ? "btn-ghost" : "btn-primary") + '" onclick="toggleFollow(\'' + a.id + '\')">'
@@ -2936,12 +3246,21 @@ window.openCmtDrawer = function(postId){
   var p = null;
   for(var i=0;i<state.posts.length;i++){ if(state.posts[i].id === postId){ p = state.posts[i]; break; } }
   if(!p) return;
+  var cmtMe = currentUser();
   var list = (p.comments || []).map(function(c){
     var u = userById(c.authorId) || { name:"已注销", handle:"", emoji:"🐾", color:"#888" };
+    var likes = c.likes || [];
+    var liked = cmtMe && likes.indexOf(cmtMe.id) >= 0;
     return '<div class="cmt-item">'
-      + '<img class="avatar avatar-sm" src="' + avatarFor(u) + '">'
+      + '<a href="#/user/' + encodeURIComponent(u.handle || "") + '"><img class="avatar avatar-sm" src="' + avatarFor(u) + '"></a>'
       + '<div style="min-width:0;flex:1"><div class="tiny"><b>' + escapeHtml(u.name) + '</b>' + levelBadge(u) + ' <span class="muted">' + timeAgo(c.createdAt) + '</span></div>'
-      + '<div style="font-size:calc(var(--fs-base)*(0.933));white-space:pre-wrap">' + formatContent(c.content) + '</div></div>'
+      + '<div style="font-size:calc(var(--fs-base)*(0.933));white-space:pre-wrap">' + formatContent(c.content) + '</div>'
+      + '<div class="cmt-acts">'
+      +   '<button class="cmt-like' + (liked ? " on" : "") + '" onclick="toggleCommentLike(\'' + p.id + '\',\'' + c.id + '\',1)">'
+      +     (liked ? "❤️" : "🤍") + ' ' + (likes.length || "") + '</button>'
+      +   (cmtMe && (cmtMe.id === c.authorId || cmtMe.role === "owner")
+            ? '<button class="cmt-del" onclick="deleteComment(\'' + p.id + '\',\'' + c.id + '\')">删除</button>' : "")
+      + '</div></div>'
       + '</div>';
   }).join("");
 
@@ -2951,6 +3270,28 @@ window.openCmtDrawer = function(postId){
     + '<input class="input" id="cmt-input" placeholder="说点什么…" onkeydown="if(event.key===\'Enter\')submitCmt(\'' + postId + '\')">'
     + '<button class="btn btn-primary btn-sm" onclick="submitCmt(\'' + postId + '\')">发送</button>'
     + '</div>');
+};
+window.toggleCommentLike = function(postId, commentId, redraw){
+  var me = currentUser(); if(!me) return;
+  var p = findPost(postId); if(!p) return;
+  var c = (p.comments || []).filter(function(x){ return x.id === commentId; })[0];
+  if(!c) return;
+  if(!Array.isArray(c.likes)) c.likes = [];
+  var i = c.likes.indexOf(me.id);
+  if(i >= 0) c.likes.splice(i, 1); else c.likes.push(me.id);
+  save();
+  if(redraw){ openCmtDrawer(postId); } else { renderApp(); }
+};
+window.deleteComment = function(postId, commentId){
+  var me = currentUser(); if(!me) return;
+  var p = findPost(postId); if(!p) return;
+  var c = (p.comments || []).filter(function(x){ return x.id === commentId; })[0];
+  if(!c) return;
+  if(c.authorId !== me.id && me.role !== "owner") return toast("只能删自己的评论");
+  askConfirm("删除这条评论？", "删掉就没了，别人也看不到了。", function(){
+    p.comments = p.comments.filter(function(x){ return x.id !== commentId; });
+    save(); openCmtDrawer(postId); toast("评论已删除");
+  }, "删除");
 };
 window.submitCmt = function(postId){
   var input = document.getElementById("cmt-input");
@@ -3120,9 +3461,16 @@ window.doRegister = function(){
 window.editMyProfile = function(){
   var me = currentUser();
   if(!me) return;
+  var fs = me.fursona || {};
   openDrawer('<h2 style="font-size:calc(var(--fs-base)*(1.133));margin:0 0 14px">编辑资料</h2>'
     + '<div class="field"><span>昵称</span><input class="input" id="profile-name" maxlength="20" value="' + escapeHtml(me.name) + '"></div>'
-    + '<div class="field"><span>简介</span><textarea class="input" id="profile-bio" rows="3" maxlength="120" placeholder="介绍一下你的兽设…">' + escapeHtml(me.bio || "") + '</textarea></div>'
+    + '<div class="field"><span>简介</span><textarea class="input" id="profile-bio" rows="3" maxlength="120" placeholder="介绍一下自己…">' + escapeHtml(me.bio || "") + '</textarea></div>'
+    + '<div class="drawer-sep">🐾 我的兽设（选填，会在主页显示成一张名片）</div>'
+    + '<div class="field"><span>兽设名</span><input class="input" id="fs-name" maxlength="16" placeholder="比如：小余 / 雪岚" value="' + escapeHtml(fs.name || "") + '"></div>'
+    + '<div class="field"><span>物种</span><input class="input" id="fs-species" maxlength="16" placeholder="比如：狼 / 狐狸 / 猫 / 龙" value="' + escapeHtml(fs.species || "") + '"></div>'
+    + '<div class="field"><span>毛色 / 特征</span><input class="input" id="fs-color" maxlength="24" placeholder="比如：银灰配白肚皮，蓝眼睛" value="' + escapeHtml(fs.color || "") + '"></div>'
+    + '<div class="field"><span>身高 / 年龄</span><input class="input" id="fs-size" maxlength="20" placeholder="比如：175cm · 17岁" value="' + escapeHtml(fs.size || "") + '"></div>'
+    + '<div class="field"><span>设定小传</span><textarea class="input" id="fs-detail" rows="3" maxlength="160" placeholder="家乡、性格、喜欢的东西…">' + escapeHtml(fs.detail || "") + '</textarea></div>'
     + '<button class="btn btn-primary btn-block" onclick="saveMyProfile()">保存</button>');
 };
 window.saveMyProfile = function(){
@@ -3137,6 +3485,14 @@ window.saveMyProfile = function(){
   if(!pv.ok){ toast("昵称不合规：" + pv.reason); return; }
   me.name = newName;
   me.bio = String(bio).trim().slice(0,120);
+  var fsName = String(((document.getElementById("fs-name")||{}).value)||"").trim().slice(0,16);
+  var fsSp = String(((document.getElementById("fs-species")||{}).value)||"").trim().slice(0,16);
+  var fsColor = String(((document.getElementById("fs-color")||{}).value)||"").trim().slice(0,24);
+  var fsSize = String(((document.getElementById("fs-size")||{}).value)||"").trim().slice(0,20);
+  var fsDetail = String(((document.getElementById("fs-detail")||{}).value)||"").trim().slice(0,160);
+  var fv = aiModerate([fsName, fsSp, fsColor, fsDetail].join(" "));
+  if(!fv.ok){ toast("兽设信息不合规：" + fv.reason); return; }
+  me.fursona = { name:fsName, species:fsSp, color:fsColor, size:fsSize, detail:fsDetail };
   save(); closeDrawer(); renderApp();
   toast("资料已更新");
 };
@@ -3172,12 +3528,37 @@ window.exportData = function(){
     toast("备份已开始下载");
   }catch(e){ toast("导出失败"); }
 };
+window.importData = function(input){
+  var f = input && input.files && input.files[0];
+  if(!f){ toast("没有选到文件"); return; }
+  var reader = new FileReader();
+  reader.onload = function(e){
+    var obj = null;
+    try{ obj = JSON.parse(String(e.target.result)); }catch(err){ toast("这个文件不是有效的备份（不是 JSON）"); return; }
+    if(!obj || !obj.users || !obj.currentUserId){ toast("备份内容不对，缺少账号数据"); return; }
+    var nUser = (obj.users || []).length, nPost = (obj.posts || []).length;
+    askConfirm("导入这份备份？",
+      "里面有 " + nUser + " 个账号、" + nPost + " 条动态。导入后会覆盖当前本机数据，建议先把现在的导出保存好。",
+      function(){
+        try{
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(obj));
+          toast("导入成功，正在重新载入…");
+          setTimeout(function(){ location.hash = "#/"; location.reload(); }, 700);
+        }catch(err){ toast("导入失败：存储空间不够"); }
+      }, "覆盖导入");
+  };
+  reader.onerror = function(){ toast("文件读不出来"); };
+  reader.readAsText(f);
+  input.value = "";
+};
 window.wipeData = function(){
-  if(!confirm("会清空本机所有 PawBook 数据（账号、动态、消息全部丢失），确定吗？")) return;
-  if(!confirm("再确认一次：真的清空？")) return;
-  try{ localStorage.removeItem(STORAGE_KEY); }catch(e){}
-  location.hash = "#/";
-  location.reload();
+  askConfirm("清空本机所有数据？", "账号、动态、消息、头像会全部删除，而且无法恢复。建议先导出备份。", function(){
+    askConfirm("最后确认一次", "真的要清空吗？这一步无法撤销。", function(){
+      try{ localStorage.removeItem(STORAGE_KEY); }catch(e){}
+      location.hash = "#/";
+      location.reload();
+    }, "确认清空");
+  }, "继续");
 };
 /* ============================================================
    渲染：发帖编辑器
@@ -3211,8 +3592,9 @@ window.submitComposer = function(){
   var content = ta ? String(ta.value).trim() : "";
   var media = (window._draft && window._draft.media) || [];
   if(!content && !media.length){ toast("写点什么或者加张图吧"); return; }
-  var verdict = moderationCheck(content);
-  if(verdict.blocked){ toast("内容未通过审核：" + verdict.reason); return; }
+  if(me.mutedUntil && me.mutedUntil > Date.now()){ toast("你正在禁言中，" + mutedLeftTxt(me) + "，暂时不能发动态"); return; }
+  var verdict = moderationCheck(content, "post");
+  if(verdict.blocked){ toast(rejectMsg(verdict)); if(verdict.muted){ renderApp(); } return; }
 
   var locInput = document.getElementById("post-loc");
   var locName = locInput ? String(locInput.value).trim() : "";
@@ -3331,8 +3713,10 @@ function renderSettingsPage(me){
   html += '<div class="card"><h2>💾 数据</h2>'
     + '<div class="set-row"><div><div class="set-label">本地存储占用</div><div class="set-desc">浏览器 localStorage</div></div>'
     + '<span class="tiny muted">' + storageUsageKB() + ' KB</span></div>'
-    + '<div class="set-row"><div><div class="set-label">导出备份</div><div class="set-desc">下载 JSON 快照</div></div>'
+    + '<div class="set-row"><div><div class="set-label">导出备份</div><div class="set-desc">下载 JSON 快照，换手机或清理浏览器前先导一份</div></div>'
     + '<button class="btn btn-ghost btn-sm" onclick="exportData()">导出</button></div>'
+    + '<div class="set-row"><div><div class="set-label">导入备份</div><div class="set-desc">选之前导出的 .json 文件，一键恢复全部内容</div></div>'
+    + '<label class="file-btn btn-sm">选择文件<input type="file" accept="application/json,.json" onchange="importData(this)"></label></div>'
     + '<div class="set-row"><div><div class="set-label">清空本地数据</div><div class="set-desc">不可恢复，谨慎操作</div></div>'
     + '<button class="btn btn-danger btn-sm" onclick="wipeData()">清空</button></div>'
     + '</div>';
@@ -3471,6 +3855,19 @@ window.galleryStep = function(d){
 window.closeGallery = function(){ window._gallery = null; overlayEl.innerHTML = ""; };
 
 /* ------------------------- 更多菜单 ------------------------- */
+window.editPost = function(id){
+  var p = findPost(id), me = currentUser();
+  if(!p || !me || me.id !== p.authorId) return toast("只能编辑自己的动态");
+  askText("编辑动态内容", "改完会立即生效，并标记为「已编辑」。", p.content || "", function(txt){
+    var v = String(txt || "").trim();
+    if(!v) return false;
+    var rv = reviewContent(v, "post-edit");
+    if(!rv.ok){ toast(rejectMsg(rv)); return false; }
+    p.content = v;
+    p.editedAt = Date.now();
+    save(); renderApp(); toast("已更新");
+  });
+};
 window.openPostMenu = function(id){
   var p = findPost(id), me = currentUser();
   if(!p) return;
@@ -3481,6 +3878,7 @@ window.openPostMenu = function(id){
     + '<button class="btn btn-ghost btn-block" style="margin-bottom:9px" onclick="closeDrawer();sharePost(\'' + id + '\')">🔗 分享 / 复制链接</button>'
     + '<button class="btn btn-ghost btn-block" style="margin-bottom:9px" onclick="closeDrawer();go(\'#/post/' + id + '\')">📄 查看详情</button>'
     + '<button class="btn btn-ghost btn-block" style="margin-bottom:9px" onclick="closeDrawer();reportPost(\'' + id + '\')">🚩 举报</button>'
+    + ((me && me.id === p.authorId) ? '<button class="btn btn-ghost btn-block" style="margin-bottom:9px" onclick="closeDrawer();editPost(\'' + id + '\')">✏️ 编辑内容</button>' : "")
     + (mine ? '<button class="btn btn-danger btn-block" onclick="closeDrawer();confirmDeletePost(\'' + id + '\')">🗑 删除这条动态</button>' : ""));
 };
 
@@ -3495,10 +3893,14 @@ function pagePost(me, route){
     + '<div class="card"><h2>💬 评论（' + ((p.comments||[]).length) + '）</h2>'
     +   ((p.comments||[]).length ? p.comments.map(function(c){
           return '<div style="display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--border)">'
-            + '<img class="avatar avatar-sm" src="' + avatarFor(userById(c.authorId) || {}) + '">'
+            + (function(){var cu=userById(c.authorId)||{}; return '<a href="#/user/' + encodeURIComponent(cu.handle||"") + '"><img class="avatar avatar-sm" src="' + avatarFor(cu) + '"></a>';})()
             + '<div><b>' + escapeHtml((userById(c.authorId) || {}).name || "网友") + '</b>'
             + '<span class="tiny muted"> · ' + timeAgo(c.createdAt) + '</span>'
-            + '<p style="margin:2px 0 0">' + escapeHtml(c.content) + '</p></div></div>';
+            + '<p style="margin:2px 0 0">' + escapeHtml(c.content) + '</p>'
+            + '<div class="cmt-acts"><button class="cmt-like' + ((c.likes || []).indexOf(me.id) >= 0 ? " on" : "") + '" onclick="toggleCommentLike(\'' + p.id + '\',\'' + c.id + '\')">'
+            +   ((c.likes || []).indexOf(me.id) >= 0 ? "❤️" : "🤍") + ' ' + ((c.likes || []).length || "") + '</button>'
+            +   (me.id === c.authorId || me.role === "owner" ? '<button class="cmt-del" onclick="deleteComment(\'' + p.id + '\',\'' + c.id + '\')">删除</button>' : "")
+            + '</div></div></div>';
         }).join("") : '<p class="muted tiny">还没有评论，去说两句吧</p>')
     +   '<button class="btn btn-primary btn-sm" style="margin-top:12px" onclick="openCmtDrawer(\'' + p.id + '\')">写评论</button>'
     + '</div>';
@@ -3527,7 +3929,7 @@ function renderReel(p, me){
 
   var mediaHtml;
   if(vids.length){
-    mediaHtml = '<div class="reel-media"><video src="' + vids[0].src + '" muted loop playsinline preload="metadata"'
+    mediaHtml = '<div class="reel-media"><video src="' + vids[0].src + '" muted loop playsinline' + (state.settings && state.settings.autoPlayVideo === false ? '' : ' autoplay') + ' preload="metadata"'
       + (vids[0].poster ? ' poster="' + vids[0].poster + '"' : "") + '></video></div>';
   }else{
     mediaHtml = '<div class="reel-media grad" style="' + bg + '">'
@@ -3896,8 +4298,29 @@ function pageRank(me, route){
   }
   return html;
 }
+function fursonaCardHtml(user){
+  var f = user.fursona;
+  if(!f || (!f.name && !f.species && !f.color && !f.detail)) return "";
+  var rows = [];
+  if(f.species) rows.push('<span class="fs-chip">🐾 ' + escapeHtml(f.species) + '</span>');
+  if(f.color) rows.push('<span class="fs-chip">🎨 ' + escapeHtml(f.color) + '</span>');
+  if(f.size) rows.push('<span class="fs-chip">📏 ' + escapeHtml(f.size) + '</span>');
+  return '<div class="fursona-card">'
+    + '<div class="fs-head">🦊 <b>' + escapeHtml(f.name || user.name) + '</b><span class="tiny muted">兽设名片</span></div>'
+    + (rows.length ? '<div class="fs-chips">' + rows.join("") + '</div>' : "")
+    + (f.detail ? '<div class="fs-detail">' + escapeHtml(f.detail) + '</div>' : "")
+    + '</div>';
+}
 function renderProfileCard(viewer, user){
   var isMine = viewer.id === user.id;
+  if(!isMine && isBlockedBetween(viewer, user)){
+    return '<div class="card pc"><div class="empty"><div class="empty-icon">🚫</div>'
+      + '<div class="empty-title">你们之间有拉黑关系</div>'
+      + '<div class="tiny muted">互相看不到对方的动态与资料。可以在下方解除。</div>'
+      + '<div style="margin-top:12px"><button class="btn btn-ghost btn-sm" onclick="toggleBlock(\'' + user.id + '\')">'
+      + ((viewer.blocked || []).indexOf(user.id) >= 0 ? "解除拉黑" : "解除对我的拉黑需对方操作")
+      + '</button></div></div></div>';
+  }
   var iFollow = (viewer.following || []).indexOf(user.id) >= 0;
   var followsMe = (user.following || []).indexOf(viewer.id) >= 0;
   var avatarHtml;
@@ -3921,6 +4344,7 @@ function renderProfileCard(viewer, user){
     + growthPanel(user, isMine)
     + '<p class="muted" style="font-size:calc(var(--fs-base)*(0.933));margin:10px 0 8px">' + escapeHtml(user.bio || "还没有写简介") + '</p>'
     + '<div class="tag-cloud" style="justify-content:center;margin-bottom:12px">' + tags + '</div>'
+    + fursonaCardHtml(user)
     + '<div class="pc-stats">'
     +   '<span><b>' + postCount + '</b>动态</span>'
     +   '<span><b>' + (user.following || []).length + '</b>关注</span>'
@@ -3940,7 +4364,12 @@ function renderProfileCard(viewer, user){
           + (canChatWith(viewer, user)
               ? '<button class="btn btn-primary btn-sm" onclick="go(\'#/chat/' + encodeURIComponent(user.handle) + '\')">发消息</button>'
               : '<button class="btn btn-ghost btn-sm" onclick="toggleFollow(\'' + user.id + '\')" title="关注后即可聊天">关注后聊</button>')
+          + '<button class="btn btn-ghost btn-sm" onclick="toggleBlock(\'' + user.id + '\')">'
+          +   ((viewer.blocked || []).indexOf(user.id) >= 0 ? "解除拉黑" : "拉黑") + '</button>'
+          + '<button class="btn btn-ghost btn-sm" onclick="reportUser(\'' + user.id + '\')">举报</button>'
           + '</div>')
+    + ((viewer.blocked || []).indexOf(user.id) >= 0
+        ? '<p class="tiny" style="color:#ff9a9a;text-align:center;margin:10px 0 0">你已拉黑 TA：互相看不到动态，也无法私信。</p>' : "")
     + '</div>';
 }
 
@@ -3965,6 +4394,34 @@ function homeHero(me){
     + '</div></div>';
 }
 
+function announcementHtml(me){
+  var a = state.announcement;
+  if(!a || !a.text) return "";
+  if(me && me.dismissedAnn === a.at) return "";
+  var owner = userById(a.byId) || {};
+  return '<div class="ann-bar">'
+    + '<div class="ann-top">📢 <b>全站公告</b><span class="tiny muted">' + escapeHtml(owner.name || "站长") + ' · ' + timeAgo(a.at) + '</span>'
+    + '<button class="ann-close" onclick="dismissAnn(' + a.at + ')" title="知道了">✕</button></div>'
+    + '<div class="ann-text">' + escapeHtml(a.text) + '</div>'
+    + '</div>';
+}
+window.dismissAnn = function(at){
+  var me = currentUser(); if(!me) return;
+  me.dismissedAnn = at; save(); renderApp();
+};
+window.editAnnouncement = function(){
+  if(!isOwner()) return toast("只有站长能发公告");
+  var cur = state.announcement;
+  askText("全站公告", "写一条会显示在所有人首页顶部的通知，比如活动、更新说明。留空表示清除公告。", (cur && cur.text) || "", function(txt){
+    var v = String(txt || "").trim().slice(0, 160);
+    var me = currentUser();
+    if(!v){ state.announcement = null; save(); closeDrawer(); renderApp(); toast("公告已清除"); return; }
+    var rv = aiModerate(v);
+    if(!rv.ok){ toast("公告内容不合规：" + rv.reason); return false; }
+    state.announcement = { text:v, byId:me.id, at:Date.now() };
+    save(); closeDrawer(); renderApp(); toast("公告已发布");
+  });
+};
 function pageHome(me, sortedPosts){
   var tab = state.feedTab || "rec";
   var html = '<div class="topbar"><div class="topbar-title">' + PAW_SVG + ' 首页</div>'
@@ -3975,6 +4432,7 @@ function pageHome(me, sortedPosts){
     +   '<button class="icon-btn" title="搜索" onclick="go(\'#/search\')">🔍</button>'
     +   '<button class="icon-btn" title="发动态" onclick="renderComposerDrawer()">✏️</button>'
     + '</div></div>'
+    + announcementHtml(me)
     + '<div class="feed-tabs">'
     +   '<button class="ftab ' + (tab === "rec" ? "active" : "") + '" onclick="switchFeedTab(\'rec\')">推荐</button>'
     +   '<button class="ftab ' + (tab === "follow" ? "active" : "") + '" onclick="switchFeedTab(\'follow\')">关注</button>'
@@ -4167,6 +4625,31 @@ function pageTag(me, route){
     + (posts.length ? posts.map(renderPostCard).join("") : '<div class="empty"><div class="empty-icon">🏷️</div><div class="empty-title">这个话题还没有动态</div></div>');
 }
 
+/* 通知页上的「我的权限」入口：站长 / 管理员都能从这里一步进后台 */
+function permissionCardHtml(me){
+  if(!me) return "";
+  var role = adminRoleOf(me);
+  if(role === "owner"){
+    return '<div class="card perm-card">'
+      + '<div class="perm-head"><span class="perm-badge">👑 站长权限</span><span class="tiny muted">Lv.999999999 · 全站最高权限</span></div>'
+      + '<p class="tiny muted" style="margin:0">封禁账号、任免管理员、改等级与任务规则、清空周榜、下架任何内容；任何管理员都约束不到你。</p>'
+      + '<div class="perm-actions">'
+      + '<button class="btn btn-primary btn-sm" onclick="go(\'#/admin\')">进入站长控制台</button>'
+      + '<button class="btn btn-ghost btn-sm" onclick="go(\'#/manage\')">本周管理台</button>'
+      + '</div></div>';
+  }
+  if(role === "admin" || role === "moderator"){
+    return '<div class="card perm-card">'
+      + '<div class="perm-head"><span class="perm-badge">🗂️ ' + (role === "admin" ? "超级管理员" : "内容审核员") + '</span>'
+      + '<span class="tiny muted">任期剩余 ' + daysLeftTxt(me.adminUntil || 0) + '</span></div>'
+      + '<p class="tiny muted" style="margin:0">处理举报、下架违规内容、禁言违规用户。任期到本周日 24:00 自动收回，下周一自动换一批。</p>'
+      + '<div class="perm-actions">'
+      + '<button class="btn btn-primary btn-sm" onclick="go(\'#/manage\')">进入管理台</button>'
+      + '<button class="btn btn-ghost btn-sm" onclick="go(\'#/rank\')">看本周活跃榜</button>'
+      + '</div></div>';
+  }
+  return "";
+}
 function pageNotifications(me){
   var list = state.notifications.filter(function(n){ return n.userId === me.id; });
   var bot = aiBot();
@@ -4174,7 +4657,9 @@ function pageNotifications(me){
   var unread = list.filter(function(n){ return !n.read; }).length;
 
   var html = '<div class="topbar"><div class="topbar-title">通知</div>'
-    + '<div class="topbar-actions"><button class="btn btn-ghost btn-sm" onclick="markAllRead()">全部已读</button></div></div>';
+    + '<div class="topbar-actions"><button class="btn btn-ghost btn-sm" onclick="markAllRead()">全部已读</button><button class="btn btn-ghost btn-sm" onclick="clearReadNotif()">清空已读</button></div></div>';
+
+  html += permissionCardHtml(me);
 
   html += '<div class="card"><h2>💬 私信</h2>';
   if(bot){
@@ -4199,20 +4684,40 @@ function pageNotifications(me){
   html += '</div>';
 
   html += '<div class="card"><h2>🔔 通知（' + unread + ' 条未读）</h2>';
-  if(list.length){
-    html += list.map(function(n){
+  var nt = window._notifTab || "all";
+  var counts = { all:list.length, act:0, follow:0, system:0 };
+  list.forEach(function(n){ var k = notifKind(n); if(k === "like" || k === "comment") counts.act++; else if(k === "follow") counts.follow++; else counts.system++; });
+  html += '<div class="notif-tabs">'
+    + [['all','全部',counts.all], ['act','互动',counts.act], ['follow','关注',counts.follow], ['system','系统',counts.system]].map(function(x){
+        return '<button class="ntab' + (nt === x[0] ? " active" : "") + '" onclick="setNotifTab(\'' + x[0] + '\')">' + x[1] + '<i>' + x[2] + '</i></button>';
+      }).join("")
+    + '</div>';
+  var shown = list.filter(function(n){
+    if(nt === "all") return true;
+    var k = notifKind(n);
+    if(nt === "act") return k === "like" || k === "comment";
+    if(nt === "follow") return k === "follow";
+    return k === "system" || k === "other";
+  });
+  if(list.length && !shown.length){
+    html += '<p class="muted tiny" style="padding:10px 0">这个分类下暂时没有通知，换一个标签看看。</p>';
+  }
+  if(shown.length){
+    html += shown.map(function(n){
       var actor = n.actorId ? userById(n.actorId) : null;
-      var href = actor ? ('#/user/' + encodeURIComponent(actor.handle)) : (n.link || '#/notifications');
+      var href = (n.link && n.link !== "#/notifications")
+        ? n.link
+        : (actor ? ('#/user/' + encodeURIComponent(actor.handle)) : (n.link || '#/notifications'));
       return '<a class="conv-item notif-row" href="' + href + '" onclick="markNotifRead(\'' + n.id + '\')" style="' + (n.read ? "opacity:.62" : "") + '">'
         + (actor
             ? '<img class="avatar" src="' + avatarFor(actor) + '">'
             : '<div class="conv-av-g">' + (n.sys ? "🤖" : "🔔") + '</div>')
         + '<div class="conv-body"><div>' + escapeHtml(n.text) + '</div>'
-        + '<div class="tiny muted">' + timeAgo(n.createdAt) + (actor ? ' · 点一下看 TA 的主页' : '') + '</div></div>'
+        + '<div class="tiny muted">' + timeAgo(n.createdAt) + (href.indexOf("#/post/") === 0 ? ' · 点一下看这条动态' : (actor ? ' · 点一下看 TA 的主页' : ' · 点一下查看')) + '</div></div>'
         + (n.read ? "" : '<span class="badge" style="background:var(--accent)">新</span>')
         + '</a>';
     }).join("");
-  }else{
+  }else if(!list.length){
     html += '<div class="empty"><div class="empty-icon">🔕</div><div class="empty-title">暂时没有通知</div>'
       + '<div class="tiny muted">有人点赞、评论或关注你时，会出现在这里</div></div>';
   }
@@ -4231,6 +4736,63 @@ function emojiPanelHtml(){
     + '</div>';
 }
 
+window.openConvMenu = function(userId){
+  var me = currentUser(); if(!me) return;
+  var u = userById(userId); if(!u) return;
+  if(!Array.isArray(me.pinnedChats)) me.pinnedChats = [];
+  if(!Array.isArray(me.mutedChats)) me.mutedChats = [];
+  if(!Array.isArray(me.hiddenChats)) me.hiddenChats = [];
+  var isPin = me.pinnedChats.indexOf(userId) >= 0;
+  var isMute = me.mutedChats.indexOf(userId) >= 0;
+  var html = '<div class="drawer-head"><div class="drawer-title">' + escapeHtml(u.name) + ' 的会话</div>'
+    + '<button class="icon-btn" onclick="closeDrawer()">✕</button></div>'
+    + '<div class="drawer-body">'
+    + '<button class="btn btn-ghost btn-block" style="margin-bottom:8px" onclick="toggleConvPin(\'' + userId + '\')">'
+    +   (isPin ? "📌 取消置顶" : "📌 置顶这个会话") + '</button>'
+    + '<button class="btn btn-ghost btn-block" style="margin-bottom:8px" onclick="toggleConvMute(\'' + userId + '\')">'
+    +   (isMute ? "🔔 取消免打扰" : "🔕 开启免打扰（不占角标）") + '</button>'
+    + '<button class="btn btn-ghost btn-block" style="margin-bottom:8px" onclick="go(\'#/user/' + encodeURIComponent(u.handle) + '\');closeDrawer()">👤 看 TA 的主页</button>'
+    + '<button class="btn btn-ghost btn-block" style="margin-bottom:8px" onclick="clearChatWith(\'' + userId + '\')">🧹 清空聊天记录</button>'
+    + '<button class="btn btn-danger btn-block" onclick="deleteConv(\'' + userId + '\')">🗑 删除这个会话</button>'
+    + '<p class="tiny muted" style="margin:12px 0 0">删除只影响你的列表，对方那边还在；有新消息会自动重新出现。</p>'
+    + '</div>';
+  openDrawer(html);
+};
+window.toggleConvPin = function(userId){
+  var me = currentUser(); if(!me) return;
+  if(!Array.isArray(me.pinnedChats)) me.pinnedChats = [];
+  var i = me.pinnedChats.indexOf(userId);
+  if(i >= 0) me.pinnedChats.splice(i, 1); else me.pinnedChats.push(userId);
+  save(); closeDrawer(); renderApp();
+  toast(i >= 0 ? "已取消置顶" : "已置顶");
+};
+window.toggleConvMute = function(userId){
+  var me = currentUser(); if(!me) return;
+  if(!Array.isArray(me.mutedChats)) me.mutedChats = [];
+  var i = me.mutedChats.indexOf(userId);
+  if(i >= 0) me.mutedChats.splice(i, 1); else me.mutedChats.push(userId);
+  save(); closeDrawer(); renderApp();
+  toast(i >= 0 ? "已取消免打扰" : "已开启免打扰");
+};
+window.clearChatWith = function(userId){
+  var me = currentUser(); if(!me) return;
+  askConfirm("清空和 TA 的聊天记录？", "只清空你这边的记录，对方那边不受影响，清完不可恢复。", function(){
+    state.messages = state.messages.filter(function(m){
+      return !((m.from === me.id && m.to === userId) || (m.from === userId && m.to === me.id));
+    });
+    if(!Array.isArray(me.hiddenChats)) me.hiddenChats = [];
+    if(me.hiddenChats.indexOf(userId) < 0) me.hiddenChats.push(userId);
+    save(); closeDrawer(); renderApp(); toast("聊天记录已清空");
+  }, "清空");
+};
+window.deleteConv = function(userId){
+  var me = currentUser(); if(!me) return;
+  askConfirm("删除这个会话？", "会话会从列表里移除，有新消息时会重新出现。", function(){
+    if(!Array.isArray(me.hiddenChats)) me.hiddenChats = [];
+    if(me.hiddenChats.indexOf(userId) < 0) me.hiddenChats.push(userId);
+    save(); closeDrawer(); renderApp(); toast("会话已删除");
+  }, "删除");
+};
 function pageChatList(me){
   var convs = conversationsFor(me).filter(function(c){
     var u = userById(c.other);
@@ -4248,6 +4810,20 @@ function pageChatList(me){
   var html = '<div class="topbar"><div class="topbar-title">💬 聊天</div>'
     + '<div class="topbar-actions"><button class="btn btn-primary btn-sm" onclick="openGroupDrawer()">＋ 建群</button></div></div>';
 
+  /* 置顶排前，被删除的会话不显示 */
+  var pinned = me.pinnedChats || [];
+  var hidden = me.hiddenChats || [];
+  var muted = me.mutedChats || [];
+  convs = convs.filter(function(c){ return hidden.indexOf(c.other) < 0; });
+  convs.sort(function(a, b){
+    var pa = pinned.indexOf(a.other) >= 0 ? 1 : 0;
+    var pb = pinned.indexOf(b.other) >= 0 ? 1 : 0;
+    if(pa !== pb) return pb - pa;
+    if(bot && a.other === bot.id && !(pinned.indexOf(bot.id) >= 0)) return -1;
+    if(bot && b.other === bot.id && !(pinned.indexOf(bot.id) >= 0)) return 1;
+    return (b.lastAt || 0) - (a.lastAt || 0);
+  });
+
   html += '<div class="card chat-list-card">';
   if(convs.length){
     html += convs.map(function(c){
@@ -4256,15 +4832,21 @@ function pageChatList(me){
       state.messages.forEach(function(m){
         if(m.from === u.id && m.to === me.id && !m.read) unread++;
       });
-      return '<a class="conv-row" href="#/chat/' + encodeURIComponent(u.handle) + '">'
+      var isPin = pinned.indexOf(u.id) >= 0;
+      var isMute = muted.indexOf(u.id) >= 0;
+      return '<div class="conv-line' + (isPin ? " pinned" : "") + '">'
+        + '<a class="conv-row" href="#/chat/' + encodeURIComponent(u.handle) + '">'
         + '<img class="avatar" src="' + avatarFor(u) + '">'
         + '<div class="conv-main">'
-        +   '<div class="conv-name">' + escapeHtml(u.name) + levelBadge(u) + (u.role === "bot" ? '<span class="role-chip role-mod">AI</span>' : "") + '</div>'
+        +   '<div class="conv-name">' + escapeHtml(u.name) + levelBadge(u) + (u.role === "bot" ? '<span class="role-chip role-mod">AI</span>' : "")
+        +   (isPin ? '<span class="conv-tag">置顶</span>' : "") + (isMute ? '<span class="conv-tag mute">免打扰</span>' : "") + '</div>'
         +   '<div class="conv-last">' + escapeHtml(String(c.lastMsg || "").slice(0, 22) || "还没有消息") + '</div>'
         + '</div>'
         + '<div class="conv-meta"><span class="tiny muted">' + (c.lastAt ? timeAgo(c.lastAt) : "") + '</span>'
-        +   (unread ? '<span class="badge">' + unread + '</span>' : "") + '</div>'
-        + '</a>';
+        +   (unread && !isMute ? '<span class="badge">' + unread + '</span>' : "") + '</div>'
+        + '</a>'
+        + '<button class="conv-more" onclick="openConvMenu(\'' + u.id + '\')" title="会话设置">···</button>'
+        + '</div>';
     }).join("");
   }else{
     html += '<p class="muted tiny" style="padding:10px 0">还没有会话，去关注几位兽友就能开聊了。</p>';
@@ -4357,9 +4939,10 @@ function pageChatGroup(me, g){
     +     '<div class="tiny muted">' + (g.members || []).length + ' 位成员' + (isOwnerOfGroup ? " · 你是群主" : "") + '</div></div>'
     +   '</div>'
     +   '<div style="flex:1"></div>'
-    +   (isOwnerOfGroup ? '<button class="icon-btn" title="切换公开/私密" onclick="toggleGroupPrivacy(\'' + g.id + '\')">' + (g.privacy === "public" ? "🔓" : "🔒") + '</button>' : "")
+    +   '<button class="icon-btn" title="群设置" onclick="openGroupSettings(\'' + g.id + '\')">⚙️</button>'
     +   '<button class="icon-btn" title="退出群" onclick="leaveGroup(\'' + g.id + '\')">🚪</button>'
     + '</div>'
+    + (g.notice ? '<div class="group-notice">📢 ' + escapeHtml(g.notice) + '</div>' : "")
     + '<div class="chat-body" id="chat-body"></div>'
     + '<div class="chat-input-row">'
     +   '<button class="btn btn-ghost btn-sm emoji-toggle" onclick="toggleEmojiPanel()" title="表情">😺</button>'
@@ -4561,6 +5144,7 @@ function pageManage(me){
         + '<div class="tiny muted">' + (r.appeal ? "账号申诉" : "内容举报") + ' · ' + timeAgo(r.createdAt) + '</div>'
         + '<div class="mgr-text">' + escapeHtml(r.reason) + '</div>'
         + (p ? '<div class="mgr-quote">' + escapeHtml(String(p.content || "（图片动态）").slice(0, 60)) + (author ? ' —— ' + escapeHtml(author.name) : '') + '</div>' : '')
+        + (r.userId && !p ? '<div class="mgr-quote">被举报人：' + escapeHtml((userById(r.userId) || {}).name || "已注销") + '</div>' : '')
         + '<div class="mgr-actions">'
         +   '<button class="btn btn-danger btn-sm" onclick="moderateReport(\'' + r.id + '\',\'remove\')">下架并处罚</button>'
         +   '<button class="btn btn-ghost btn-sm" onclick="moderateReport(\'' + r.id + '\',\'dismiss\')">驳回</button>'
@@ -4594,7 +5178,7 @@ function pageManage(me){
   html += members.slice(0, 20).map(function(u){
     var muted = u.mutedUntil && u.mutedUntil > Date.now();
     return '<div class="mgr-user">'
-      + '<img class="avatar avatar-sm" src="' + avatarFor(u) + '">'
+      + '<a href="#/user/' + encodeURIComponent(u.handle||"") + '"><img class="avatar avatar-sm" src="' + avatarFor(u) + '"></a>'
       + '<div style="flex:1;min-width:0"><div class="mgr-uname">' + escapeHtml(u.name) + adminBadgeOf(u) + '</div>'
       + '<div class="tiny muted">@' + escapeHtml(u.handle) + (muted ? ' · 禁言中' : '') + '</div></div>'
       + '<button class="btn btn-ghost btn-sm" onclick="adminMute(\'' + u.id + '\',1)">禁言1天</button>'
@@ -4650,6 +5234,32 @@ function pageAdmin(me){
     + '<div class="stat-box"><b>' + admins.length + '</b><span>在任管理员</span></div>'
     + '</div>';
 
+  /* 全站公告 */
+  html += '<div class="card"><h2>📢 站内公告</h2>'
+    + '<p class="tiny muted" style="margin:0 0 8px">' + (state.announcement && state.announcement.text ? '当前：' + escapeHtml(state.announcement.text) : '还没有公告。发一条会显示在所有用户首页顶部。') + '</p>'
+    + '<button class="btn btn-primary btn-sm" onclick="editAnnouncement()">' + (state.announcement && state.announcement.text ? "修改公告" : "发布公告") + '</button></div>';
+
+  /* 待处理举报（站长可直接处理） */
+  if(pending.length){
+    html += '<div class="card"><h2>🛡️ 待处理举报（' + pending.length + '）</h2>'
+      + pending.slice(0, 8).map(function(r){
+          var pp = null;
+          for(var i = 0; i < state.posts.length; i++){ if(state.posts[i].id === r.postId){ pp = state.posts[i]; break; } }
+          var who = pp ? (userById(pp.authorId) || {}) : (userById(r.userId) || {});
+          return '<div class="mgr-item">'
+            + '<div class="tiny muted">' + (r.userId && !pp ? "用户举报" : "内容举报") + ' · ' + timeAgo(r.createdAt) + '</div>'
+            + '<div class="mgr-text">' + escapeHtml(r.reason) + '</div>'
+            + (pp ? '<div class="mgr-quote">' + escapeHtml(String(pp.content || "（图片动态）").slice(0, 60)) + '</div>' : '')
+            + (who && who.name ? '<div class="mgr-quote">涉及：' + escapeHtml(who.name) + '</div>' : '')
+            + '<div class="mgr-actions">'
+            +   '<button class="btn btn-danger btn-sm" onclick="moderateReport(\'' + r.id + '\',\'remove\')">处罚</button>'
+            +   '<button class="btn btn-ghost btn-sm" onclick="moderateReport(\'' + r.id + '\',\'dismiss\')">驳回</button>'
+            + '</div></div>';
+        }).join("")
+      + (pending.length > 8 ? '<p class="tiny muted" style="margin:8px 0 0">还有 ' + (pending.length - 8) + ' 条，去本周管理台继续处理。</p>' : '')
+      + '</div>';
+  }
+
   /* 站长特权说明 */
   html += '<div class="card owner-hero">'
     + '<div class="owner-line"><span class="role-chip role-owner">站长</span><b>' + escapeHtml(me.name) + '</b>'
@@ -4665,7 +5275,7 @@ function pageAdmin(me){
   if(admins.length){
     html += admins.map(function(u){
       return '<div class="mgr-user">'
-        + '<img class="avatar avatar-sm" src="' + avatarFor(u) + '">'
+        + '<a href="#/user/' + encodeURIComponent(u.handle||"") + '"><img class="avatar avatar-sm" src="' + avatarFor(u) + '"></a>'
         + '<div style="flex:1;min-width:0"><div class="mgr-uname">' + escapeHtml(u.name) + adminBadgeOf(u) + '</div>'
         + '<div class="tiny muted">@' + escapeHtml(u.handle) + ' · 剩 ' + daysLeftTxt(u.adminUntil) + '</div></div>'
         + '<button class="btn btn-ghost btn-sm" onclick="adminSetStaff(\'' + u.id + '\',\'none\')">提前卸任</button>'
@@ -4713,7 +5323,7 @@ function pageAdmin(me){
     var isStaff = !!adminRoleOf(u);
     return '<div class="mgr-item" style="border-top:1px solid var(--border)">'
       + '<div class="mgr-user" style="padding:0">'
-      +   '<img class="avatar avatar-sm" src="' + avatarFor(u) + '">'
+      +   '<a href="#/user/' + encodeURIComponent(u.handle||"") + '"><img class="avatar avatar-sm" src="' + avatarFor(u) + '"></a>'
       +   '<div style="flex:1;min-width:0"><div class="mgr-uname">' + escapeHtml(u.name) + adminBadgeOf(u)
       +     (u.bannedForever ? '<span class="role-chip role-ban">已封禁</span>' : "")
       +     (muted ? '<span class="role-chip role-ban">禁言中</span>' : "") + '</div>'
@@ -4781,7 +5391,7 @@ function pageAdmin(me){
     html += weekRank.slice(0, 10).map(function(e){
       return '<div class="mgr-user" style="margin-top:6px">'
         + '<span class="rank-no" style="width:28px">' + (weekRank.indexOf(e) + 1) + '</span>'
-        + '<img class="avatar avatar-sm" src="' + avatarFor(e.user) + '">'
+        + '<a href="#/user/' + encodeURIComponent(e.user.handle||"") + '"><img class="avatar avatar-sm" src="' + avatarFor(e.user) + '"></a>'
         + '<div style="flex:1;min-width:0"><div class="mgr-uname">' + escapeHtml(e.user.name) + '</div>'
         + '<div class="tiny muted">活跃 ' + e.score + '</div></div>'
         + '<button class="btn btn-ghost btn-sm" onclick="adminClearScore(\'' + e.user.id + '\')">清空活跃</button>'
@@ -4910,7 +5520,8 @@ function renderMainLayout(){
   }else if(route.path === "/settings"){
     mainContent = renderSettingsPage(me);
   }else if(route.path === "/profile"){
-    mainContent = renderProfileCard(me, me)
+    mainContent = permissionCardHtml(me)
+      + renderProfileCard(me, me)
       + '<div class="topbar"><div class="topbar-title" style="font-size:calc(var(--fs-base)*(1.067))">我的动态</div></div>'
       + (function(){
           var mine = sortedPosts.filter(function(p){ return p.authorId === me.id; });
@@ -5027,6 +5638,20 @@ function bindScrollFx(){
   }, { passive: true });
 }
 
+function renderMuteBanner(me){
+  var mainEl = appEl.querySelector(".main");
+  if(!mainEl) return;
+  var old = mainEl.querySelector(".mute-banner");
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  var txt = mutedLeftTxt(me);
+  if(!txt) return;
+  var d = document.createElement("div");
+  d.className = "mute-banner";
+  d.innerHTML = '<div class="mute-head">⛔ 你正在被禁言 · ' + txt + '</div>'
+    + '<div class="mute-sub">' + (me.aiMuteReason ? '原因：' + escapeHtml(me.aiMuteReason) + '。' : '')
+    + '禁言期间仍可浏览、点赞、关注、改资料，但不能发动态、评论和私信，到期自动解除。</div>';
+  mainEl.insertBefore(d, mainEl.firstChild);
+}
 function renderApp(){
   applySettings();
   ensureWeekly();
@@ -5042,6 +5667,7 @@ function renderApp(){
   var keepScroll = !pageChanged;
   var y = window.scrollY;
   renderMainLayout();
+  renderMuteBanner(me);
   if(r.path === "/chat" || r.path.indexOf("/chat/") === 0) renderChatBody();
   if(keepScroll) window.scrollTo(0, y);
   var mainEl = appEl.querySelector(".main");
@@ -5056,6 +5682,23 @@ function renderApp(){
   lastRenderPath = r.path;
 }
 
+/* ---------- 回到顶部 ---------- */
+(function(){
+  var btn = document.createElement("button");
+  btn.id = "toTopBtn";
+  btn.className = "to-top";
+  btn.innerHTML = "↑";
+  btn.title = "回到顶部";
+  btn.onclick = function(){ window.scrollTo({ top:0, behavior:"smooth" }); };
+  document.body.appendChild(btn);
+  function upd(){
+    var y = window.scrollY || document.documentElement.scrollTop || 0;
+    btn.classList.toggle("show", y > 600);
+  }
+  window.addEventListener("scroll", upd, { passive:true });
+  document.addEventListener("scroll", upd, { passive:true });
+  setTimeout(upd, 300);
+})();
 window.addEventListener("hashchange", function(){ renderApp(); });
 renderApp();
 </script>
